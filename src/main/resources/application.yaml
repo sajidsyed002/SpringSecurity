@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: SpringSecurity
+  security:
+    user:
+      name: sds
+      password: sds
